@@ -43,7 +43,7 @@ CREATE TABLE Tickets_LOG (
     LogID NUMBER,
     TicketID NUMBER NOT NULL,
     ActionType VARCHAR2(20) NOT NULL,
-    ActionTime DATE DEFAULT SYSDATE NOT NULL,
+    ActionTime TIMESTAMP DEFAULT SYSTIMESTAMP NOT NULL,
 
     CONSTRAINT pk_tickets_log PRIMARY KEY (LogID),
     CONSTRAINT chk_log_action CHECK (ActionType IN ('INSERT', 'UPDATE'))
