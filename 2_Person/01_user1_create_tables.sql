@@ -48,3 +48,7 @@ CREATE TABLE Tickets_LOG (
     CONSTRAINT pk_tickets_log PRIMARY KEY (LogID),
     CONSTRAINT chk_log_action CHECK (ActionType IN ('INSERT', 'UPDATE'))
 );
+
+
+
+
